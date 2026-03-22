@@ -1,0 +1,22 @@
+# Data and training artifacts
+train/
+product_images/
+runs/
+
+# Model weights and archives
+*.pt
+*.pth
+*.zip
+
+# Python cache/build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local env/OS/editor
+.env
+.venv/
+.vscode/
+.DS_Store
